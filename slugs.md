@@ -32,6 +32,7 @@
 | `AFDIAN` | `afdian` | `AfdianIcon` |
 | `AFFiNE` | `affine` | `AffineIcon` |
 | `AI Dungeon` | `aidungeon` | `AidungeonIcon` |
+| `AI SDK` | `aisdk` | `AisdkIcon` |
 | `AIB` | `aib` | `AibIcon` |
 | `AIOHTTP` | `aiohttp` | `AiohttpIcon` |
 | `AList` | `alist` | `AlistIcon` |
@@ -406,6 +407,7 @@
 | `Bricks` | `bricks` | `BricksIcon` |
 | `British Airways` | `britishairways` | `BritishairwaysIcon` |
 | `Broadcom` | `broadcom` | `BroadcomIcon` |
+| `Browserslist` | `browserslist` | `BrowserslistIcon` |
 | `Bruno` | `bruno` | `BrunoIcon` |
 | `Buddy` | `buddy` | `BuddyIcon` |
 | `Budibase` | `budibase` | `BudibaseIcon` |
@@ -2044,6 +2046,7 @@
 | `OpenText` | `opentext` | `OpentextIcon` |
 | `OpenTofu` | `opentofu` | `OpentofuIcon` |
 | `OpenVPN` | `openvpn` | `OpenvpnIcon` |
+| `OpenVSX` | `openvsx` | `OpenvsxIcon` |
 | `OpenWrt` | `openwrt` | `OpenwrtIcon` |
 | `OpenZFS` | `openzfs` | `OpenzfsIcon` |
 | `OpenZeppelin` | `openzeppelin` | `OpenzeppelinIcon` |
@@ -3336,6 +3339,7 @@
 | `elementary` | `elementary` | `ElementaryIcon` |
 | `esbuild` | `esbuild` | `EsbuildIcon` |
 | `etcd` | `etcd` | `EtcdIcon` |
+| `eve` | `eve` | `EveIcon` |
 | `figshare` | `figshare` | `FigshareIcon` |
 | `fish shell` | `fishshell` | `FishshellIcon` |
 | `foobar2000` | `foobar2000` | `Foobar2000Icon` |
