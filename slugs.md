@@ -400,6 +400,7 @@
 | `Brandfetch` | `brandfetch` | `BrandfetchIcon` |
 | `Brandfolder` | `brandfolder` | `BrandfolderIcon` |
 | `Brave` | `brave` | `BraveIcon` |
+| `Brave Origin` | `braveorigin` | `BraveoriginIcon` |
 | `Breaker` | `breaker` | `BreakerIcon` |
 | `Brenntag` | `brenntag` | `BrenntagIcon` |
 | `Brevo` | `brevo` | `BrevoIcon` |
