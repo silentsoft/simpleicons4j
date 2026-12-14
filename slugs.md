@@ -2974,6 +2974,7 @@
 | `Tumblr` | `tumblr` | `TumblrIcon` |
 | `Turbo` | `turbo` | `TurboIcon` |
 | `TurboSquid` | `turbosquid` | `TurbosquidIcon` |
+| `Turbopack` | `turbopack` | `TurbopackIcon` |
 | `Turborepo` | `turborepo` | `TurborepoIcon` |
 | `Turkish Airlines` | `turkishairlines` | `TurkishairlinesIcon` |
 | `Turso` | `turso` | `TursoIcon` |
