@@ -2614,6 +2614,7 @@
 | `Simple Analytics` | `simpleanalytics` | `SimpleanalyticsIcon` |
 | `Simple Icons` | `simpleicons` | `SimpleiconsIcon` |
 | `Simple Icons CDN` | `simpleiconscdn` | `SimpleiconscdnIcon` |
+| `Simple Icons Standard` | `simpleiconsstandard` | `SimpleiconsstandardIcon` |
 | `SimpleLocalize` | `simplelocalize` | `SimplelocalizeIcon` |
 | `SimpleLogin` | `simplelogin` | `SimpleloginIcon` |
 | `SimpleX` | `simplex` | `SimplexIcon` |
@@ -2621,6 +2622,7 @@
 | `Sina Weibo` | `sinaweibo` | `SinaweiboIcon` |
 | `Singapore Airlines` | `singaporeairlines` | `SingaporeairlinesIcon` |
 | `SingleStore` | `singlestore` | `SinglestoreIcon` |
+| `Singlepath` | `singlepath` | `SinglepathIcon` |
 | `SitePoint` | `sitepoint` | `SitepointIcon` |
 | `Sitecore` | `sitecore` | `SitecoreIcon` |
 | `Skaffold` | `skaffold` | `SkaffoldIcon` |
